@@ -22,7 +22,6 @@ int main(){
 		scanf("%d",&a[i]);
 	}
 	
-	//copy mang a sang mang b
 	copyArray(a,b,n);
 	
 	printf("\nMang sau khi copy: \n");
